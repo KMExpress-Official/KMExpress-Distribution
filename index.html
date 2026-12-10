@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#d71932">
+  <meta name="description" content="صفحة تحميل تطبيق K.M Express لفريق العمل">
+  <title>K.M Express | تحميل التطبيق</title>
+  <style>
+    :root{color-scheme:light;--red:#d71932;--ink:#171717;--muted:#525252;--paper:#f5f5f5;--line:#e5e5e5}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Segoe UI",Tahoma,sans-serif;min-height:100vh;display:grid;place-items:center;padding:22px}
+    main{width:min(100%,540px);background:#fff;border-radius:28px;padding:clamp(24px,6vw,44px);box-shadow:0 18px 60px #17171714;text-align:center}
+    img{width:118px;height:118px;object-fit:contain;border-radius:24px}h1{margin:18px 0 6px;font-size:clamp(28px,7vw,40px);letter-spacing:.02em}p{color:var(--muted);line-height:1.8;margin:8px 0}
+    .team{color:var(--red);font-weight:700}.meta{margin:24px 0;padding:16px;border-radius:18px;background:#fdf0f2;display:grid;gap:6px}.version{font-size:20px;font-weight:700;color:var(--red)}
+    a.button,button{border:0;border-radius:16px;background:var(--red);color:#fff;padding:15px 22px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;min-height:52px;width:100%;margin-top:10px}
+    a[aria-disabled="true"]{background:#a3a3a3;pointer-events:none}.instructions{margin-top:24px;text-align:start;border-top:1px solid var(--line);padding-top:18px}.instructions h2{font-size:18px}.instructions ol{line-height:1.9;padding-inline-start:24px;color:var(--muted)}
+    .language{background:transparent;color:var(--red);border:1px solid #f2b7c0;width:auto;min-height:40px;padding:8px 14px;margin:0 0 12px}.hash{font-size:12px;overflow-wrap:anywhere;color:#737373;margin-top:12px}
+  </style>
+</head>
+<body>
+<main>
+  <button class="language" id="language" type="button">English</button>
+  <div><img src="km-express-logo.png" alt="K.M Express"></div>
+  <h1>K.M Express</h1>
+  <p id="tagline">تطبيق إدارة التوصيل الخاص بفريق K.M Express</p>
+  <p class="team" id="team">خاص بفريق عمل K.M Express</p>
+  <section class="meta" aria-live="polite">
+    <span id="latestLabel">أحدث إصدار</span><span class="version" id="version">0.9.0 Beta</span>
+    <span id="notes">نسخة تجريبية لفريق العمل.</span><span id="published"></span>
+  </section>
+  <a class="button" id="download" href="#" aria-disabled="true">سيتم تفعيل التحميل بعد النشر</a>
+  <section class="instructions">
+    <h2 id="installTitle">طريقة التثبيت</h2>
+    <ol id="steps"><li>نزّل ملف APK من زر التحميل.</li><li>افتح الملف واسمح بالتثبيت لهذا المصدر عند طلب Android.</li><li>أكّد التثبيت كتحديث؛ لا تحذف التطبيق لمسح بياناته.</li></ol>
+  </section>
+  <p class="hash" id="hash"></p>
+</main>
+<script>
+let lang='ar';let data=null;
+const copy={ar:{dir:'rtl',tag:'تطبيق إدارة التوصيل الخاص بفريق K.M Express',team:'خاص بفريق عمل K.M Express',latest:'أحدث إصدار',ready:'تحميل التطبيق للأندرويد',waiting:'سيتم تفعيل التحميل بعد النشر',title:'طريقة التثبيت',steps:['نزّل ملف APK من زر التحميل.','افتح الملف واسمح بالتثبيت لهذا المصدر عند طلب Android.','أكّد التثبيت كتحديث؛ لا تحذف التطبيق لمسح بياناته.'],published:'تاريخ النشر: ',unavailable:'لا يوجد إصدار منشور بعد.'},en:{dir:'ltr',tag:'Delivery management for the K.M Express team',team:'For K.M Express team members',latest:'Latest release',ready:'Download for Android',waiting:'Download will be enabled after publishing',title:'Installation',steps:['Download the APK using the button.','Open it and allow this source if Android asks.','Confirm installation as an update; do not uninstall the app.'],published:'Published: ',unavailable:'No release has been published yet.'}};
+function render(){const t=copy[lang];document.documentElement.lang=lang;document.documentElement.dir=t.dir;document.getElementById('language').textContent=lang==='ar'?'English':'العربية';document.getElementById('tagline').textContent=t.tag;document.getElementById('team').textContent=t.team;document.getElementById('latestLabel').textContent=t.latest;document.getElementById('installTitle').textContent=t.title;document.getElementById('steps').replaceChildren(...t.steps.map(s=>{const li=document.createElement('li');li.textContent=s;return li}));const link=document.getElementById('download');const valid=data&&data.downloadUrl&&data.downloadUrl.startsWith('https://');link.textContent=valid?t.ready:t.waiting;link.href=valid?data.downloadUrl:'#';link.setAttribute('aria-disabled',valid?'false':'true');document.getElementById('version').textContent=data?.versionName||'0.9.0-beta';document.getElementById('notes').textContent=(lang==='ar'?data?.releaseNotesAr:data?.releaseNotesEn)||t.unavailable;document.getElementById('published').textContent=data?.publishedAt?t.published+data.publishedAt:'';document.getElementById('hash').textContent=data?.sha256?'SHA-256: '+data.sha256:''}
+document.getElementById('language').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';render()});fetch('release.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{data=v;render()}).catch(()=>render());render();
+</script>
+</body>
+</html>
