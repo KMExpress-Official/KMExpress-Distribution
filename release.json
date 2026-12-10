@@ -2,9 +2,9 @@
   "versionCode": 2,
   "versionName": "0.9.0-beta",
   "minimumVersionCode": 1,
-  "downloadUrl": "",
+  "downloadUrl": "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.0-beta/kmexpress-0.9.0-beta.apk",
   "releaseNotesAr": "نسخة تجريبية لفريق عمل K.M Express.",
   "releaseNotesEn": "Beta release for the K.M Express team.",
-  "sha256": "",
-  "publishedAt": ""
+  "sha256": "5bf01d307b7cb8b75c012ed75df36e6a2661fb7c76940702101de0798cfafac1",
+  "publishedAt": "2026-12-10T23:49:59Z"
 }
