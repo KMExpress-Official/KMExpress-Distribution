@@ -1,10 +1,10 @@
 {
-    "versionCode":  5,
-    "versionName":  "0.9.3-beta",
-    "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.3-beta/kmexpress-0.9.3-beta.apk",
-    "releaseNotesAr":  "Ù†Ø³Ø®Ø© ØªØ¬Ø±ÙŠØ¨ÙŠØ© 0.9.3-beta: ØªØ­Ø³ÙŠÙ† Ù†Ù‚Ù„ Ø§Ù„Ø£ÙˆØ±Ø¯Ø±Ø§Øª ÙˆØªØ±ØªÙŠØ¨Ù‡Ø§ØŒ ØªØ­Ø¯ÙŠØ« ExcelØŒ ÙˆÙÙ„Ø§ØªØ± Ø§Ù„Ù…Ø¯ÙŠØ± ÙˆØ§Ù„Ù…Ø±ØªØ¬Ø¹Ø§Øª ÙˆØ§Ù„ØªØªØ¨Ø¹.",
-    "releaseNotesEn":  "Beta 0.9.3: improves order transfers and courier ordering, safe Excel updates, and manager filters, returns custody, and tracking.",
-    "sha256":  "699b9ee979cf36bd237e9d795865c8ecfd9bc9f119192f7462b09966a44bd40c",
-    "publishedAt":  "2026-12-11T21:13:25Z"
+  "versionCode": 5,
+  "versionName": "0.9.3-beta",
+  "minimumVersionCode": 1,
+  "downloadUrl": "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.3-beta/kmexpress-0.9.3-beta.apk",
+  "releaseNotesAr": "نسخة تجريبية 0.9.3-beta: تحسين نقل الأوردرات وترتيبها، تحديث Excel، وفلاتر المدير والمرتجعات والتتبع.",
+  "releaseNotesEn": "Beta 0.9.3: improves order transfers and courier ordering, safe Excel updates, and manager filters, returns custody, and tracking.",
+  "sha256": "699b9ee979cf36bd237e9d795865c8ecfd9bc9f119192f7462b09966a44bd40c",
+  "publishedAt": "2026-12-11T21:20:12.402Z"
 }
