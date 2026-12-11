@@ -1,10 +1,10 @@
-{
-  "versionCode": 5,
-  "versionName": "0.9.3-beta",
-  "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.3-beta/kmexpress-0.9.3-beta.apk",
-  "releaseNotesAr": "نسخة تجريبية 0.9.3-beta: تحسين نقل الأوردرات وترتيبها، تحديث Excel، وفلاتر المدير والمرتجعات والتتبع.",
-  "releaseNotesEn": "Beta 0.9.3: improves order transfers and courier ordering, safe Excel updates, and manager filters, returns custody, and tracking.",
-  "sha256": "699b9ee979cf36bd237e9d795865c8ecfd9bc9f119192f7462b09966a44bd40c",
-  "publishedAt": "2026-12-11T21:20:12.402Z"
+﻿{
+    "versionCode":  6,
+    "versionName":  "0.9.4-beta",
+    "minimumVersionCode":  1,
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.4-beta/kmexpress-0.9.4-beta.apk",
+    "releaseNotesAr":  "إصلاحات ترتيب الأوردرات وعهدة المرتجعات وتحديث اللوكيشن من Excel، وتحسين معاينة التحديث والملف الشخصي.",
+    "releaseNotesEn":  "Fixes courier ordering and returns custody, Excel location refresh and selection, and profile loading.",
+    "sha256":  "f6fe3e8629da36c193121860efcffa776301a5c0a96e2e8635afc8cb87dc8d6d",
+    "publishedAt":  "2026-12-11T23:04:30Z"
 }
