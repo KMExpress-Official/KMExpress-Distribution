@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  7,
-    "versionName":  "0.9.5-beta",
+    "versionCode":  8,
+    "versionName":  "0.9.6-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.5-beta/kmexpress-0.9.5-beta.apk",
-    "releaseNotesAr":  "إصلاح ترتيب أوردرات المندوب ومتابعة المرتجعات القديمة.",
-    "releaseNotesEn":  "Fixes courier order reordering and manager returns custody tracking.",
-    "sha256":  "11983e39eb717f5b97a610ace67d40075219be62391fe684a3ab6020bcd189e4",
-    "publishedAt":  "2026-12-12T00:18:11Z"
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.6-beta/kmexpress-0.9.6-beta.apk",
+    "releaseNotesAr":  "تحسينات خدمة العملاء وتقارير Excel وكفاءة تحميل البيانات.",
+    "releaseNotesEn":  "Improves customer service data paging and verifies complete Excel exports.",
+    "sha256":  "400371c0752d7f4b56d605fc1a8b7be46324d1b2a11a87f18fe517349411fd8c",
+    "publishedAt":  "2026-12-13T00:50:03Z"
 }
