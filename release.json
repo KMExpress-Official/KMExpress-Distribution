@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  8,
-    "versionName":  "0.9.6-beta",
+    "versionCode":  9,
+    "versionName":  "0.9.7-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.6-beta/kmexpress-0.9.6-beta.apk",
-    "releaseNotesAr":  "تحسينات خدمة العملاء وتقارير Excel وكفاءة تحميل البيانات.",
-    "releaseNotesEn":  "Improves customer service data paging and verifies complete Excel exports.",
-    "sha256":  "400371c0752d7f4b56d605fc1a8b7be46324d1b2a11a87f18fe517349411fd8c",
-    "publishedAt":  "2026-12-13T00:50:03Z"
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.7-beta/kmexpress-0.9.7-beta.apk",
+    "releaseNotesAr":  "إصلاح تمرير القائمة الجانبية وصلاحيات خدمة العملاء وصفحة المتابعة.",
+    "releaseNotesEn":  "Fixes drawer scrolling, customer service role updates, and staff monitoring access.",
+    "sha256":  "a430e2c11d8f1fb9b003f3e2e3f849914dfd122547efc42bea81db4f10d5ccb3",
+    "publishedAt":  "2026-12-13T01:38:33Z"
 }
