@@ -1,10 +1,10 @@
-﻿{
-    "versionCode":  11,
-    "versionName":  "0.9.9-beta",
-    "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.9-beta/kmexpress-0.9.9-beta.apk",
-    "releaseNotesAr":  "إصلاح صلاحيات موظفي خدمة العملاء وحجز الأوردرات وسجل طلبات المساعدة وتصميم أزرار التواصل.",
-    "releaseNotesEn":  "Fixes customer service role visibility, order leases, help request history, and responsive contact actions.",
-    "sha256":  "a916c81dfbe7142d374dd95892a8add521fc5f6f05d9726f8505bcd6cd2945c8",
-    "publishedAt":  "2026-12-13T18:31:00Z"
+{
+  "versionCode": 11,
+  "versionName": "0.9.9-beta",
+  "minimumVersionCode": 1,
+  "downloadUrl": "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.9-beta/kmexpress-0.9.9-beta.apk",
+  "releaseNotesAr": "إصلاح حفظ متابعة خدمة العملاء دون نتيجة إلزامية، إبقاء جميع الأوردرات غير المنتهية وطلبات المساعدة النشطة في قوائمها، واحتساب إضافة اللوكيشن الجديد مرة واحدة فقط.",
+  "releaseNotesEn": "Fixes customer service saves without a required result, keeps all nonterminal orders and active help requests visible, and credits each first location addition only once.",
+  "sha256": "a916c81dfbe7142d374dd95892a8add521fc5f6f05d9726f8505bcd6cd2945c8",
+  "publishedAt": "2026-12-13T18:31:20Z"
 }
