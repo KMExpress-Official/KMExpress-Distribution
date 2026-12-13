@@ -1,10 +1,10 @@
-{
-  "versionCode": 11,
-  "versionName": "0.9.9-beta",
-  "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.9-beta/kmexpress-0.9.9-beta.apk",
-  "releaseNotesAr": "إصلاح حفظ متابعة خدمة العملاء دون نتيجة إلزامية، إبقاء جميع الأوردرات غير المنتهية وطلبات المساعدة النشطة في قوائمها، واحتساب إضافة اللوكيشن الجديد مرة واحدة فقط.",
-  "releaseNotesEn": "Fixes customer service saves without a required result, keeps all nonterminal orders and active help requests visible, and credits each first location addition only once.",
-  "sha256": "a916c81dfbe7142d374dd95892a8add521fc5f6f05d9726f8505bcd6cd2945c8",
-  "publishedAt": "2026-12-13T18:31:20Z"
+﻿{
+    "versionCode":  12,
+    "versionName":  "0.9.10-beta",
+    "minimumVersionCode":  1,
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.10-beta/kmexpress-0.9.10-beta.apk",
+    "releaseNotesAr":  "عرض الأوردرات غير المكتملة فقط في قائمة مطلوب العمل عليها، مع عداد محدث وترجمة إنجليزية.",
+    "releaseNotesEn":  "Shows only incomplete open orders in the Needs work list and keeps its count synchronized.",
+    "sha256":  "695915a402bd4464b34293b7e37d90b6130e4315ae50297d2c63257aa171c4ad",
+    "publishedAt":  "2026-12-13T19:18:01Z"
 }
