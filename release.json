@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  9,
-    "versionName":  "0.9.7-beta",
+    "versionCode":  10,
+    "versionName":  "0.9.8-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.7-beta/kmexpress-0.9.7-beta.apk",
-    "releaseNotesAr":  "إصلاح تمرير القائمة الجانبية وصلاحيات خدمة العملاء وصفحة المتابعة.",
-    "releaseNotesEn":  "Fixes drawer scrolling, customer service role updates, and staff monitoring access.",
-    "sha256":  "a430e2c11d8f1fb9b003f3e2e3f849914dfd122547efc42bea81db4f10d5ccb3",
-    "publishedAt":  "2026-12-13T01:38:33Z"
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.8-beta/kmexpress-0.9.8-beta.apk",
+    "releaseNotesAr":  "إصلاح صلاحيات موظفي خدمة العملاء وحجز الأوردرات وسجل طلبات المساعدة وتصميم أزرار التواصل.",
+    "releaseNotesEn":  "Fixes customer service role visibility, order leases, help request history, and responsive contact actions.",
+    "sha256":  "fc4331042f93d3df12a498df7681d9bdc5e045b88fe63e313f18c2afad4555fe",
+    "publishedAt":  "2026-12-13T17:03:42Z"
 }
