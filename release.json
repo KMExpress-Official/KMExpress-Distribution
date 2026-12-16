@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  14,
-    "versionName":  "0.9.12-beta",
+    "versionCode":  15,
+    "versionName":  "0.9.13-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.12-beta/kmexpress-0.9.12-beta.apk",
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.13-beta/kmexpress-0.9.13-beta.apk",
     "releaseNotesAr":  "ترتيب ذكي محلي للمندوبين، مع تثبيت المحطة الحالية ومزامنة تحديثات العناوين واللوكيشن.",
     "releaseNotesEn":  "Adds local smart courier routing with pinned current stops and live address/location updates.",
-    "sha256":  "3e6673d9e2ed29342652dd8be7e2e35620cd5f81d8a83ac43e40e7559a86377d",
-    "publishedAt":  "2026-12-16T21:53:01Z"
+    "sha256":  "50094300b5a3adb27840299fa407a11a74bc5ce60acd930fdb75846246cee1c4",
+    "publishedAt":  "2026-12-16T23:39:01Z"
 }
