@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  12,
-    "versionName":  "0.9.10-beta",
+    "versionCode":  13,
+    "versionName":  "0.9.11-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.10-beta/kmexpress-0.9.10-beta.apk",
-    "releaseNotesAr":  "عرض الأوردرات غير المكتملة فقط في قائمة مطلوب العمل عليها، مع عداد محدث وترجمة إنجليزية.",
-    "releaseNotesEn":  "Shows only incomplete open orders in the Needs work list and keeps its count synchronized.",
-    "sha256":  "695915a402bd4464b34293b7e37d90b6130e4315ae50297d2c63257aa171c4ad",
-    "publishedAt":  "2026-12-13T19:18:01Z"
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.11-beta/kmexpress-0.9.11-beta.apk",
+    "releaseNotesAr":  "تحديث داخلي للفريق.",
+    "releaseNotesEn":  "Internal team update.",
+    "sha256":  "bf1081081da49d156b41072a2667b3153d34315916b40b60c68e15906eeed2b2",
+    "publishedAt":  "2026-12-16T00:57:56Z"
 }
