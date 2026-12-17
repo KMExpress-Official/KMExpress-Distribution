@@ -1,10 +1,10 @@
-{
-  "versionCode": 15,
-  "versionName": "0.9.13-beta",
-  "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.13-beta/kmexpress-0.9.13-beta.apk",
-  "releaseNotesAr": "إصلاح استيراد أرقام الأوردر التي تحتوي على حروف أو علامات، مع الحفاظ على الرقم كاملًا عبر الإدخال والبحث والتصدير.",
-  "releaseNotesEn": "Fixes importing alphanumeric and punctuated order numbers, preserving the full identifier across entry, search, and export.",
-  "sha256": "50094300b5a3adb27840299fa407a11a74bc5ce60acd930fdb75846246cee1c4",
-  "publishedAt": "2026-12-16T23:39:01Z"
+﻿{
+    "versionCode":  16,
+    "versionName":  "0.9.14-beta",
+    "minimumVersionCode":  1,
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.14-beta/kmexpress-0.9.14-beta.apk",
+    "releaseNotesAr":  "إضافة تحديث مسار المندوب من Excel بترتيب حرفي، مع التحقق الذري من الأوردرات المفتوحة ورفض الملفات القديمة أو غير المطابقة.",
+    "releaseNotesEn":  "Adds exact manager-controlled courier route updates from Excel with atomic validation of open orders and stale or mismatched files.",
+    "sha256":  "237d8e4ae6d610303ce1aeed37f7d64a547b69f0b77a00b19d0f8f66f4b4acf0",
+    "publishedAt":  "2026-12-17T02:13:08Z"
 }
