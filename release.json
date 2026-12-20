@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  17,
-    "versionName":  "0.9.15-beta",
+    "versionCode":  18,
+    "versionName":  "0.9.16-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.15-beta/kmexpress-0.9.15-beta.apk",
-    "releaseNotesAr":  "إصلاح سحب الأوردر وإظهار الحسابات الجديدة، وإضافة إدارة المناطق وقوالب Excel وتوزيع الأوردرات حسب المنطقة، وتحسين تحديث PWA ومتابعة طلبات المساعدة.",
-    "releaseNotesEn":  "Fixes order withdrawal and pending-account visibility; adds managed delivery regions, region-aware Excel import and group assignment; improves PWA updates and support-request resolution.",
-    "sha256":  "91284ec395f56333183b2e3632980f7e8238d57de306f62c70aba64482c4dfcd",
-    "publishedAt":  "2026-12-20T22:07:38Z"
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.16-beta/kmexpress-0.9.16-beta.apk",
+    "releaseNotesAr":  "إصلاح انهيار إنشاء الحساب وإظهار حسابات الفريق والاعتماد لحظيًا، مع السماح بإعادة توزيع الأوردرات المفتوحة التي سبق العمل عليها دون تغيير تاريخها أو بياناتها المالية.",
+    "releaseNotesEn":  "Fixes registration failure handling and live staff account visibility, and allows safe reassignment of previously worked open orders while preserving order and financial history.",
+    "sha256":  "28f63e4d9622012071891fa8490a145f83a78745f70e1ac8e8f2cba7b12f805a",
+    "publishedAt":  "2026-12-20T23:22:03Z"
 }
