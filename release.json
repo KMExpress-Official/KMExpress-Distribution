@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  18,
-    "versionName":  "0.9.16-beta",
+    "versionCode":  19,
+    "versionName":  "0.9.17-beta",
     "minimumVersionCode":  1,
-    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.16-beta/kmexpress-0.9.16-beta.apk",
-    "releaseNotesAr":  "إصلاح انهيار إنشاء الحساب وإظهار حسابات الفريق والاعتماد لحظيًا، مع السماح بإعادة توزيع الأوردرات المفتوحة التي سبق العمل عليها دون تغيير تاريخها أو بياناتها المالية.",
-    "releaseNotesEn":  "Fixes registration failure handling and live staff account visibility, and allows safe reassignment of previously worked open orders while preserving order and financial history.",
-    "sha256":  "28f63e4d9622012071891fa8490a145f83a78745f70e1ac8e8f2cba7b12f805a",
-    "publishedAt":  "2026-12-20T23:22:03Z"
+    "downloadUrl":  "https://github.com/KMExpress-Official/KMExpress-Distribution/releases/download/v0.9.17-beta/kmexpress-0.9.17-beta.apk",
+    "releaseNotesAr":  "استيراد الأوردرات دون توزيع، وتجميع الأوردرات غير الموزعة حسب المنطقة مع توزيع جماعي أو فردي، وحفظ ترتيب Excel وعرض بيانات الشركة والمنطقة والتاريخ على الهاتف.",
+    "releaseNotesEn":  "Imports new orders as unassigned, groups unassigned orders by region with individual or whole-region assignment, preserves Excel order, and displays company, region, and order date on Android.",
+    "sha256":  "e8438f5c2a91402473e7653997580548e53f40008ee8912c792686e47c94f731",
+    "publishedAt":  "2026-12-21T00:55:41Z"
 }
